@@ -4,12 +4,12 @@ A research workflow that plans a question, searches for evidence, and synthesize
 
 ## Project status
 
-Course learning project; prepared as an individual portfolio repository. The code reflects the course implementation and will benefit from further personal extensions and a documented evaluation.
-
-## Attribution and license
-
-This project is derived from [Ed Donner's AI Agents course material](https://github.com/ed-donner/agents). The original MIT license and copyright notice are preserved in [LICENSE](LICENSE). Please see the course source for its full context.
+Learning project adapted from course material and prepared as an individual portfolio repository. It contains selected source files; further personal extensions and a documented evaluation can strengthen it.
 
 ## Setup
 
-Review the project-specific dependencies and configuration before running. Add API keys through environment variables or a local `.env` file, and never commit secrets or personal data.
+Review the dependencies and configuration before running. Add API keys through environment variables or a local `.env` file, and never commit secrets or personal data.
+
+## License
+
+See [LICENSE](LICENSE) for the license and required copyright notice.
